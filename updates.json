@@ -1,7 +1,18 @@
 {
   "addons": {
     "{f04904c6-c58e-4e76-89b0-ef2375180bad}": {
-      "updates": []
+      "updates": [
+        {
+          "version": "0.5.28",
+          "update_link": "https://calcifer-code73.github.io/cine-explorer-updates/3b3a1408a2964ea4be33-0.5.28.xpi",
+          "update_hash": "sha256:a41236e820ce48c4f1586c105232803bb4b5859841918d583b659cabc843785a",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        }
+      ]
     }
   }
 }
