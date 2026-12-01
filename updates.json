@@ -3,9 +3,9 @@
     "{f04904c6-c58e-4e76-89b0-ef2375180bad}": {
       "updates": [
         {
-          "version": "0.5.51",
-          "update_link": "https://calcifer-code73.github.io/cine-explorer-updates/Cine_Explorer_v0.5.51.xpi",
-          "update_hash": "sha256:0d49815f3f66a808e7f00e102f482623dcfc214c15366c63b65e41b4900ccdaa",
+          "version": "0.5.52",
+          "update_link": "https://calcifer-code73.github.io/cine-explorer-updates/Cine_Explorer_v0.5.52.xpi",
+          "update_hash": "sha256:a898e251252e4199e0ef4c57d958037c3adaffc13b0dba33db263fe0ee928d85",
           "applications": {
             "gecko": {
               "strict_min_version": "142.0"
